@@ -1,0 +1,43 @@
+MANUAL PENGGUNA APLIKASI REKOMENDASI RESEP
+
+Deskripsi singkat
+Aplikasi ini memberikan rekomendasi resep berdasarkan bahan yang dimasukkan pengguna. Sistem berjalan di localhost dengan XAMPP menggunakan PHP untuk data resep statis dan JavaScript untuk logika pencarian di sisi klien.
+
+Memasang Proyek
+1. Pastikan XAMPP terpasang.
+2. Pastikan folder aplikasi berada di C:\xampp\htdocs\Recipe-Recommender
+3. Aktifkan Apache melalui XAMPP Control Panel.
+
+Menjalankan aplikasi
+1. Buka peramban lalu akses http://localhost/Recipe-Recommender/
+2. Halaman utama akan menampilkan area input bahan, filter diet, quick add, dan preset.
+
+Memasukkan bahan
+1. Ketik bahan yang tersedia, pisahkan dengan koma. Contoh: ayam, bawang putih, wortel, kecap asin
+2. Atau gunakan quick add chip. Klik satu chip untuk menambah bahan; jika bahan sudah ada, akan muncul peringatan bahan ini sudah ada.
+3. Gunakan preset untuk mengisi bahan sekaligus. Preset juga dapat mengatur filter diet sesuai preset tersebut.
+
+Filter diet
+1. Pilih salah satu jika diperlukan: vegetarian, vegan, gluten-free, dairy-free.
+2. Pilihan kosong berarti tidak ada filter diet.
+
+Pencarian rekomendasi
+1. Centang atau hilangkan centang opsi cari juga di deskripsi untuk mengikutkan kata kunci pada judul dan deskripsi resep.
+2. Klik tombol Cari Rekomendasi atau tekan Ctrl Enter atau Cmd Enter.
+3. Hasil akan menampilkan daftar resep yang memenuhi filter diet dan memiliki skor kecocokan lebih dari nol.
+
+Logika penilaian sederhana
+1. Skor dasar adalah jumlah bahan yang cocok secara langsung.
+2. Jika opsi cari juga di deskripsi aktif, setiap kecocokan kata kunci di judul atau deskripsi menambah 0.5.
+3. Hasil diurutkan dari skor tertinggi ke terendah.
+
+Tampilan hasil
+1. Setiap kartu resep menampilkan gambar ilustrasi, judul, deskripsi, tag diet, daftar bahan yang cocok, dan daftar lengkap bahan resep.
+2. Warna skor menunjukkan kategori kecocokan: hijau untuk tinggi, kuning untuk sedang, merah untuk rendah.
+
+Statistik
+Bar di bagian hasil menampilkan total resep dan jumlah resep vegetarian, vegan, dan gluten-free berdasarkan dataset statis.
+
+Reset
+Klik tombol Reset untuk mengosongkan input, mengembalikan filter diet, dan membersihkan hasil.
+
